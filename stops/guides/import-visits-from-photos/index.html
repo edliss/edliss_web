@@ -11,6 +11,22 @@
   <meta property="og:description" content="Stops can work out where you’ve been from the places and times of your photos, filling in past trips and countries. Photos are read on your device and never copied.">
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../images/app-icon.png">
+  <!-- l10n:redirect -->
+  <script>
+  (function () {
+    var base = "/stops/", key = "stopsLanguage";
+    try {
+      if (localStorage.getItem(key)) return;
+      if (document.referrer.indexOf(location.origin + base) === 0) { localStorage.setItem(key, "en"); return; }
+      var lang = (navigator.language || "").toLowerCase(), prefix = lang.split("-")[0];
+      var folder = {de: "de", fr: "fr", it: "it", pt: "pt-br", ja: "ja", ko: "ko"}[prefix];
+      if (prefix === "es") folder = (lang === "es" || lang === "es-es") ? "es" : "es-mx";
+      if (prefix === "zh") folder = /hant|tw|hk|mo/.test(lang) ? "zh-hant" : "zh-hans";
+      if (folder) location.replace(base + folder + "/" + location.pathname.slice(base.length) + location.search + location.hash);
+    } catch (error) {}
+  })();
+  </script>
+  <!-- /l10n:redirect -->
   <link rel="stylesheet" href="../../style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to fill in your past travels from your photos", "description": "Stops can work out where you’ve been from the places and times of your photos, filling in past trips and countries. Photos are read on your device and never copied.", "step": [{"@type": "HowToStep", "position": 1, "name": "Open the import", "text": "Open Journal from the book button at the end of the tab bar, then tap the Settings gear. Choose Import, then Visits from Photos.", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 2, "name": "Find visits", "text": "Tap Find Visits and allow access to your photos. Stops looks through the library for places where you took two or more photos or videos."}, {"@type": "HowToStep", "position": 3, "name": "Review what was found and add it", "text": "Stops shows how many visits it found and across which years. Days already in your Timeline are left as they are. Tap Add.", "image": "https://edliss.com/stops/images/guides/photo-visits-found.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://edliss.com/stops/guides/"}, {"@type": "ListItem", "position": 3, "name": "Visits from Photos", "item": "https://edliss.com/stops/guides/import-visits-from-photos/"}]}</script>

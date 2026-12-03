@@ -11,6 +11,22 @@
   <meta property="og:description" content="Move your saved and starred places from Google Maps to Stops on iPhone: export them with Google Takeout, then import Saved Places.json in a few taps. Free.">
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../images/app-icon.png">
+  <!-- l10n:redirect -->
+  <script>
+  (function () {
+    var base = "/stops/", key = "stopsLanguage";
+    try {
+      if (localStorage.getItem(key)) return;
+      if (document.referrer.indexOf(location.origin + base) === 0) { localStorage.setItem(key, "en"); return; }
+      var lang = (navigator.language || "").toLowerCase(), prefix = lang.split("-")[0];
+      var folder = {de: "de", fr: "fr", it: "it", pt: "pt-br", ja: "ja", ko: "ko"}[prefix];
+      if (prefix === "es") folder = (lang === "es" || lang === "es-es") ? "es" : "es-mx";
+      if (prefix === "zh") folder = /hant|tw|hk|mo/.test(lang) ? "zh-hant" : "zh-hans";
+      if (folder) location.replace(base + folder + "/" + location.pathname.slice(base.length) + location.search + location.hash);
+    } catch (error) {}
+  })();
+  </script>
+  <!-- /l10n:redirect -->
   <link rel="stylesheet" href="../../style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to import your Google Maps saved places into Stops", "description": "Move your saved and starred places from Google Maps to Stops on iPhone: export them with Google Takeout, then import Saved Places.json in a few taps. Free.", "step": [{"@type": "HowToStep", "position": 1, "name": "Ask Google Takeout for your places", "text": "Go to takeout.google.com and sign in. Choose Deselect all, then tick Maps (your places) only. Leave its format as JSON.Don’t pick the separate Maps or Saved entries: they hold other things, and the Saved lists come without positions."}, {"@type": "HowToStep", "position": 2, "name": "Create the export", "text": "Choose Next step, keep Export once, and choose Create export. Google emails you a download link, usually within a few minutes."}, {"@type": "HowToStep", "position": 3, "name": "Save the file on your iPhone", "text": "Download the zip from Google’s email and open it in the Files app to unpack it. Inside Takeout › Maps (your places) you’ll find Saved Places.json. The name follows your Google language, so it may be called something else, such as Gespeicherte Orte.json.If you use labels in Google Maps, there may also be Labeled places.json. Stops reads that one too."}, {"@type": "HowToStep", "position": 4, "name": "Open Import in Stops", "text": "Open Journal from the book button at the end of the tab bar, then tap the Settings gear. Choose Import, then Google Takeout, and pick Saved Places.json.", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "Check the places and import them", "text": "Stops shows every place it found before anything is saved. Untick any you don’t want. Places you already have are marked Already Saved and are left out.Under Add To, keep New List to put them in a list of their own, or pick one of your lists. Then tap Import.", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://edliss.com/stops/guides/"}, {"@type": "ListItem", "position": 3, "name": "Google Maps saved places", "item": "https://edliss.com/stops/guides/import-google-maps-saved-places/"}]}</script>

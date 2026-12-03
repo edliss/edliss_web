@@ -11,6 +11,22 @@
   <meta property="og:description" content="Export your Google Maps Timeline from Android or iPhone and import it into Stops, so your past trips, towns and countries fill in on their own. Read on your device.">
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../images/app-icon.png">
+  <!-- l10n:redirect -->
+  <script>
+  (function () {
+    var base = "/stops/", key = "stopsLanguage";
+    try {
+      if (localStorage.getItem(key)) return;
+      if (document.referrer.indexOf(location.origin + base) === 0) { localStorage.setItem(key, "en"); return; }
+      var lang = (navigator.language || "").toLowerCase(), prefix = lang.split("-")[0];
+      var folder = {de: "de", fr: "fr", it: "it", pt: "pt-br", ja: "ja", ko: "ko"}[prefix];
+      if (prefix === "es") folder = (lang === "es" || lang === "es-es") ? "es" : "es-mx";
+      if (prefix === "zh") folder = /hant|tw|hk|mo/.test(lang) ? "zh-hant" : "zh-hans";
+      if (folder) location.replace(base + folder + "/" + location.pathname.slice(base.length) + location.search + location.hash);
+    } catch (error) {}
+  })();
+  </script>
+  <!-- /l10n:redirect -->
   <link rel="stylesheet" href="../../style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to bring your Google Maps Timeline into Stops", "description": "Export your Google Maps Timeline from Android or iPhone and import it into Stops, so your past trips, towns and countries fill in on their own. Read on your device.", "step": [{"@type": "HowToStep", "position": 1, "name": "Export your Timeline from Google", "text": "On Android, open the phone’s Settings app, then Location › Location services › Timeline, and choose Export Timeline data. On some phones Timeline sits directly under Location.On iPhone, open Google Maps, tap your profile picture and open its settings. Choose Export Timeline data, found with the Timeline and location settings, then save the file to Files.The file is usually called Timeline.json or location-history.json. Get it onto your iPhone, through iCloud Drive or AirDrop for example."}, {"@type": "HowToStep", "position": 2, "name": "Open the import in Stops", "text": "Open Journal from the book button at the end of the tab bar, then tap the Settings gear. Choose Import, then Visits from Google Timeline. The screen shows what an import changes before anything is read.", "image": "https://edliss.com/stops/images/guides/google-timeline-intro.jpg"}, {"@type": "HowToStep", "position": 3, "name": "Choose the file", "text": "Tap Choose File and pick the export. Older Takeout downloads came as one file a month: select them all at once."}, {"@type": "HowToStep", "position": 4, "name": "Review what was found and add it", "text": "Stops shows how many visits it found, on how many days and across which years. Days already in your Timeline are left as they are. Tap Add.", "image": "https://edliss.com/stops/images/guides/google-timeline-found.jpg"}, {"@type": "HowToStep", "position": 5, "name": "Let your journal build", "text": "Stops names each place through Apple Maps and works out your trips and countries as it goes. A Building Your Journal card shows the progress. A long history takes a while, and it carries on next time you open Stops."}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://edliss.com/stops/guides/"}, {"@type": "ListItem", "position": 3, "name": "Google Maps Timeline", "item": "https://edliss.com/stops/guides/import-google-timeline/"}]}</script>

@@ -11,6 +11,22 @@
   <meta property="og:description" content="Step-by-step guides for Stops: import Google Maps saved places, Apple Maps guides and GPX files, bring in your Google Timeline and photos, and export your places.">
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../images/app-icon.png">
+  <!-- l10n:redirect -->
+  <script>
+  (function () {
+    var base = "/stops/", key = "stopsLanguage";
+    try {
+      if (localStorage.getItem(key)) return;
+      if (document.referrer.indexOf(location.origin + base) === 0) { localStorage.setItem(key, "en"); return; }
+      var lang = (navigator.language || "").toLowerCase(), prefix = lang.split("-")[0];
+      var folder = {de: "de", fr: "fr", it: "it", pt: "pt-br", ja: "ja", ko: "ko"}[prefix];
+      if (prefix === "es") folder = (lang === "es" || lang === "es-es") ? "es" : "es-mx";
+      if (prefix === "zh") folder = /hant|tw|hk|mo/.test(lang) ? "zh-hant" : "zh-hans";
+      if (folder) location.replace(base + folder + "/" + location.pathname.slice(base.length) + location.search + location.hash);
+    } catch (error) {}
+  })();
+  </script>
+  <!-- /l10n:redirect -->
   <link rel="stylesheet" href="../style.css">
   <!-- l10n:alternates -->
   <link rel="alternate" hreflang="en" href="https://edliss.com/stops/guides/">
