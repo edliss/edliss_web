@@ -6,7 +6,25 @@
     <atom:link href="https://edliss.com/notes/feed.xml" rel="self" type="application/rss+xml" />
     <description>Notes on building thoughtful software.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 03 Jul 2026 04:34:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:51:49 +0000</lastBuildDate>
+    <item>
+      <title>Stops Is Out</title>
+      <link>https://edliss.com/notes/stops-is-out/</link>
+      <guid isPermaLink="true">https://edliss.com/notes/stops-is-out/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>One place for the spots worth coming back to, and it mostly looks after itself.</description>
+      <content:encoded>&lt;p&gt;Stops is on the App Store. It is the app I wanted on every road trip and never had: one place for the spots worth coming back to, and it mostly looks after itself.&lt;/p&gt;
+
+    &lt;p&gt;The idea is simple. You pass a viewpoint, a swimming spot, a bakery in a village you may never drive through again. You save it in a tap, or you don’t, and Stops still remembers you were there. Later, from the couch, the day is laid out for you and you keep what mattered.&lt;/p&gt;
+
+    &lt;p&gt;Days away become trips on their own. Before the next one, the forecast is already sitting on the places you saved, so you know which Saturday is for the lake and which is for the museum.&lt;/p&gt;
+
+    &lt;p&gt;It follows the rule from &lt;a href="https://edliss.com/notes/not-every-app-needs-an-account/"&gt;Not Every App Needs an Account&lt;/a&gt;. There is no account and there are no servers of ours. Your places live on your devices and in your own iCloud, and you can take all of it with you any time.&lt;/p&gt;
+
+    &lt;p&gt;Saving your places is free and stays free. Pro adds the extras: your past trips found in your photos, the weather on your stops, and a journal of the countries you have been to.&lt;/p&gt;
+
+    &lt;p&gt;It runs on iPhone, iPad, Mac and Apple Watch. You can see it, and get it, at &lt;a href="https://edliss.com/stops/"&gt;edliss.com/stops&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>Feature Requests Are Design Feedback</title>
       <link>https://edliss.com/notes/feature-requests-are-design-feedback/</link>

@@ -442,7 +442,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("images/bezel-silver.png") center / 100% 100% no-repeat;
+  background: url("images/bezel-silver.webp") center / 100% 100% no-repeat;
   pointer-events: none;
 }
 
@@ -452,7 +452,7 @@ img {
   }
 
   .phone::after {
-    background-image: url("images/bezel-black.png");
+    background-image: url("images/bezel-black.webp");
   }
 }
 
@@ -961,7 +961,7 @@ section {
 }
 
 .device.ipad::after {
-  background-image: url("images/bezel-ipad.png");
+  background-image: url("images/bezel-ipad.webp");
 }
 
 .device.ipad .screen {
@@ -980,7 +980,7 @@ section {
 }
 
 .device.mac::after {
-  background-image: url("images/bezel-mac.png");
+  background-image: url("images/bezel-mac.webp");
 }
 
 .device.mac .screen {
@@ -1001,7 +1001,7 @@ section {
 }
 
 .device.duo-closed::after {
-  background-image: url("images/bezel-duo-closed.png");
+  background-image: url("images/bezel-duo-closed.webp");
 }
 
 .device.duo-closed .screen {
@@ -1022,7 +1022,7 @@ section {
 }
 
 .device.duo-open::after {
-  background-image: url("images/bezel-duo-open-landscape.png");
+  background-image: url("images/bezel-duo-open-landscape.webp");
 }
 
 .device.duo-open .screen {
@@ -1054,7 +1054,7 @@ section {
 }
 
 .device.watch::after {
-  background-image: url("images/bezel-watch.png");
+  background-image: url("images/bezel-watch.webp");
 }
 
 .device.watch .screen {
