@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../../images/app-icon.png">
   <link rel="stylesheet" href="../../../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "So importierst du deine gespeicherten Orte aus Google Maps in Stops", "description": "Bring deine gespeicherten und markierten Orte von Google Maps zu Stops auf dem iPhone: Exportiere sie mit Google Takeout und importiere dann Saved Places.json mit wenigen Tippen. Kostenlos.", "step": [{"@type": "HowToStep", "position": 1, "name": "Fordere deine Orte bei Google Takeout an", "text": "Gehe zu takeout.google.com und melde dich an. Wähle Auswahl aufheben und setze dann nur bei Maps (Meine Orte) ein Häkchen. Lass das Format auf JSON.Wähle nicht die separaten Einträge Maps oder Gespeichert: Sie enthalten andere Dinge, und die gespeicherten Listen kommen ohne Positionen."}, {"@type": "HowToStep", "position": 2, "name": "Export erstellen", "text": "Wähle Nächster Schritt, behalte Einmal exportieren und wähle Export erstellen. Google schickt dir einen Download-Link per E-Mail, meist innerhalb weniger Minuten."}, {"@type": "HowToStep", "position": 3, "name": "Sichere die Datei auf deinem iPhone", "text": "Lade die ZIP-Datei aus Googles E-Mail und öffne sie in der App „Dateien“, um sie zu entpacken. In Takeout › Maps (Meine Orte) findest du Saved Places.json. Der Name richtet sich nach deiner Google-Sprache, auf Deutsch heißt die Datei zum Beispiel Gespeicherte Orte.json.Wenn du in Google Maps Labels verwendest, gibt es vielleicht auch Labeled places.json. Stops liest auch diese Datei."}, {"@type": "HowToStep", "position": 4, "name": "Öffne „Importieren“ in Stops", "text": "Öffne Journal über die Buch-Taste am Ende der Tableiste und tippe auf das Zahnrad für die Einstellungen. Wähle Importieren, dann Google Takeout, und wähle Saved Places.json.", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "Orte prüfen und importieren", "text": "Stops zeigt jeden gefundenen Ort, bevor etwas gesichert wird. Entferne das Häkchen bei allen, die du nicht willst. Orte, die du schon hast, sind als Bereits gesichert markiert und werden ausgelassen.Behalte unter Hinzufügen zu die Option Neue Liste, um sie in eine eigene Liste zu legen, oder wähle eine deiner Listen. Tippe dann auf Importieren.", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "So importierst du deine gespeicherten Orte aus Google Maps in Stops", "description": "Bring deine gespeicherten und markierten Orte von Google Maps zu Stops auf dem iPhone: Exportiere sie mit Google Takeout und importiere dann Saved Places.json mit wenigen Tippen. Kostenlos.", "step": [{"@type": "HowToStep", "position": 1, "name": "Fordere deine Orte bei Google Takeout an", "text": "Gehe zu takeout.google.com und melde dich an. Wähle Alle abwählen und hake nur Maps (Meine Orte) an, als JSON.", "image": "https://edliss.com/stops/images/guides/takeout-select.jpg"}, {"@type": "HowToStep", "position": 2, "name": "Export erstellen", "text": "Wähle Nächster Schritt, behalte Einmal exportieren und dann Export erstellen. Google schickt innerhalb weniger Minuten einen Download-Link per E-Mail.", "image": "https://edliss.com/stops/images/guides/takeout-create.jpg"}, {"@type": "HowToStep", "position": 3, "name": "Datei entpacken", "text": "Öffne die ZIP-Datei aus der E-Mail in „Dateien“. Unter Takeout › Maps (Meine Orte) liegt Saved Places.json, benannt in deiner Google-Sprache.", "image": "https://edliss.com/stops/images/guides/takeout-files.jpg"}, {"@type": "HowToStep", "position": 4, "name": "Öffne „Importieren“ in Stops", "text": "Öffne Journal und tippe auf das Zahnrad für die Einstellungen. Wähle Importieren, dann Google Takeout, und wähle die Datei.", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "Orte prüfen", "text": "Entferne das Häkchen bei allen, die du nicht willst. Orte, die du schon hast, sind als Bereits gesichert markiert und werden ausgelassen.", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}, {"@type": "HowToStep", "position": 6, "name": "Importieren", "text": "Behalte unter Hinzufügen zu die Option Neue Liste oder wähle eine deiner Listen, und tippe dann auf Importieren.", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/de/"}, {"@type": "ListItem", "position": 2, "name": "Anleitungen", "item": "https://edliss.com/stops/de/guides/"}, {"@type": "ListItem", "position": 3, "name": "Gespeicherte Orte aus Google Maps", "item": "https://edliss.com/stops/de/guides/import-google-maps-saved-places/"}]}</script>
   <!-- l10n:alternates -->
   <link rel="alternate" hreflang="en" href="https://edliss.com/stops/guides/import-google-maps-saved-places/">
@@ -61,28 +61,42 @@
     <h2>Schritt für Schritt</h2>
     <ol class="steps">
       <li class="step">
-        <!-- Screenshot wanted: images/guides/takeout-select.jpg: Google Takeout with only Maps (your places) ticked -->
         <div class="step-copy">
           <h3>Fordere deine Orte bei Google Takeout an</h3>
-          <p>Gehe zu <a href="https://takeout.google.com">takeout.google.com</a> und melde dich an. Wähle <strong>Auswahl aufheben</strong> und setze dann nur bei <strong>Maps (Meine Orte)</strong> ein Häkchen. Lass das Format auf JSON.</p><p>Wähle nicht die separaten Einträge <strong>Maps</strong> oder <strong>Gespeichert</strong>: Sie enthalten andere Dinge, und die gespeicherten Listen kommen ohne Positionen.</p>
+          <p>Gehe zu <a href="https://takeout.google.com">takeout.google.com</a> und melde dich an. Wähle <strong>Alle abwählen</strong> und hake nur <strong>Maps (Meine Orte)</strong> an, als JSON.</p>
         </div>
+          <div class="phone" role="img" aria-label="Google Takeout in Safari, nur „Maps (Meine Orte)“ angehakt">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-select.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>Export erstellen</h3>
-          <p>Wähle <strong>Nächster Schritt</strong>, behalte <strong>Einmal exportieren</strong> und wähle <strong>Export erstellen</strong>. Google schickt dir einen Download-Link per E-Mail, meist innerhalb weniger Minuten.</p>
+          <p>Wähle <strong>Nächster Schritt</strong>, behalte <strong>Einmal exportieren</strong> und dann <strong>Export erstellen</strong>. Google schickt innerhalb weniger Minuten einen Download-Link per E-Mail.</p>
         </div>
+          <div class="phone" role="img" aria-label="Google Takeout in Safari, auf „Einmal exportieren“ gestellt, mit der Taste „Export erstellen“">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-create.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>Sichere die Datei auf deinem iPhone</h3>
-          <p>Lade die ZIP-Datei aus Googles E-Mail und öffne sie in der App „Dateien“, um sie zu entpacken. In <strong>Takeout › Maps (Meine Orte)</strong> findest du <strong>Saved Places.json</strong>. Der Name richtet sich nach deiner Google-Sprache, auf Deutsch heißt die Datei zum Beispiel Gespeicherte Orte.json.</p><p>Wenn du in Google Maps Labels verwendest, gibt es vielleicht auch <strong>Labeled places.json</strong>. Stops liest auch diese Datei.</p>
+          <h3>Datei entpacken</h3>
+          <p>Öffne die ZIP-Datei aus der E-Mail in „Dateien“. Unter <strong>Takeout › Maps (Meine Orte)</strong> liegt <strong>Saved Places.json</strong>, benannt in deiner Google-Sprache.</p>
         </div>
+          <div class="phone" role="img" aria-label="Die App „Dateien“ mit dem entpackten Takeout-Download und Saved Places.json">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-files.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>Öffne „Importieren“ in Stops</h3>
-          <p>Öffne <strong>Journal</strong> über die Buch-Taste am Ende der Tableiste und tippe auf das Zahnrad für die <strong>Einstellungen</strong>. Wähle <strong>Importieren</strong>, dann <strong>Google Takeout</strong>, und wähle Saved Places.json.</p>
+          <p>Öffne <strong>Journal</strong> und tippe auf das Zahnrad für die <strong>Einstellungen</strong>. Wähle <strong>Importieren</strong>, dann <strong>Google Takeout</strong>, und wähle die Datei.</p>
         </div>
           <div class="phone" role="img" aria-label="Der Bildschirm „Importieren“ in Stops mit GPX-Datei, Google Takeout, Apple Karten-Reiseführer sowie Besuchen aus „Fotos“ und Google Timeline">
             <div class="screen">
@@ -92,8 +106,8 @@
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>Orte prüfen und importieren</h3>
-          <p>Stops zeigt jeden gefundenen Ort, bevor etwas gesichert wird. Entferne das Häkchen bei allen, die du nicht willst. Orte, die du schon hast, sind als <strong>Bereits gesichert</strong> markiert und werden ausgelassen.</p><p>Behalte unter <strong>Hinzufügen zu</strong> die Option <strong>Neue Liste</strong>, um sie in eine eigene Liste zu legen, oder wähle eine deiner Listen. Tippe dann auf <strong>Importieren</strong>.</p>
+          <h3>Orte prüfen</h3>
+          <p>Entferne das Häkchen bei allen, die du nicht willst. Orte, die du schon hast, sind als <strong>Bereits gesichert</strong> markiert und werden ausgelassen.</p>
         </div>
           <div class="phone" role="img" aria-label="Die Importprüfung in Stops, mit zehn Orten in Lissabon aus Saved Places.json, zwei davon bereits gesichert">
             <div class="screen">
@@ -101,10 +115,16 @@
             </div>
           </div>
       </li>
+      <li class="step">
+        <div class="step-copy">
+          <h3>Importieren</h3>
+          <p>Behalte unter <strong>Hinzufügen zu</strong> die Option <strong>Neue Liste</strong> oder wähle eine deiner Listen, und tippe dann auf <strong>Importieren</strong>.</p>
+        </div>
+      </li>
     </ol>
 
     <h2>Gut zu wissen</h2>
-    <ul><li>Neuere Takeout-Dateien lassen oft weg, wo ein Ort liegt. Stops findet ihn dann in Apple Karten anhand von Name und Adresse, was bei einer langen Datei einen Moment dauert.</li><li>Stops gibt jedem Ort eine Kategorie, wenn es sie erkennen kann – eine Bäckerei kommt also als Essen an, ein Strand als Strand.</li><li>Der Import ist kostenlos, und nichts verlässt dein Gerät außer den Abfragen bei Apple Karten.</li></ul>
+    <ul><li>Wenn du in Google Maps Labels verwendest, liefert Takeout vielleicht auch <strong>Labeled places.json</strong>. Stops liest auch diese Datei.</li><li>Neuere Takeout-Dateien lassen oft weg, wo ein Ort liegt. Stops findet ihn dann in Apple Karten anhand von Name und Adresse, was bei einer langen Datei einen Moment dauert.</li><li>Stops gibt jedem Ort eine Kategorie, wenn es sie erkennen kann – eine Bäckerei kommt also als Essen an, ein Strand als Strand.</li><li>Der Import ist kostenlos, und nichts verlässt dein Gerät außer den Abfragen bei Apple Karten.</li></ul>
 
     <h2>Weitere Anleitungen</h2>
     <div class="guide-list"><a href="../import-apple-maps-guide/"><strong>Apple Karten-Reiseführer</strong><span>Mach aus einem Reiseführer, den du in Apple Karten erstellt hast, eine Liste mit Stopps.</span></a><a href="../import-gpx-file/"><strong>GPX-Dateien</strong><span>Hol Wegpunkte aus Wander-, Rad- und GPS-Apps als Stopps herein.</span></a><a href="../import-google-timeline/"><strong>Google Maps Timeline</strong><span>Fülle Jahre vergangener Besuche aus dem Export deiner Google Maps Timeline aus.</span></a></div>

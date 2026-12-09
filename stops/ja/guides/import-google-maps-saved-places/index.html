@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../../images/app-icon.png">
   <link rel="stylesheet" href="../../../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Googleマップの保存済みの場所をStopsに読み込む方法", "description": "Googleマップの保存済みの場所やスターを付けた場所を、iPhoneのStopsに移しましょう。Google Takeoutで書き出し、Saved Places.jsonを数回のタップで読み込むだけ。無料。", "step": [{"@type": "HowToStep", "position": 1, "name": "Google Takeoutで場所を書き出す", "text": "takeout.google.comにアクセスしてサインインします。選択をすべて解除を選び、マップ（マイプレイス）だけにチェックを入れます。形式はJSONのままにします。別項目のマップや保存済みは選ばないでください。ほかのデータが含まれていて、保存済みのリストには位置情報が含まれません。"}, {"@type": "HowToStep", "position": 2, "name": "エクスポートを作成", "text": "次のステップを選び、1回エクスポートのままにして、エクスポートを作成を選びます。通常は数分以内に、Googleからダウンロードリンクがメールで届きます。"}, {"@type": "HowToStep", "position": 3, "name": "iPhoneにファイルを保存", "text": "Googleからのメールでzipをダウンロードし、ファイルAppで開いて展開します。Takeout › マップ（マイプレイス）の中にSaved Places.jsonがあります。ファイル名はGoogleの言語設定によって変わるため、Gespeicherte Orte.jsonのように別の名前になっていることもあります。Googleマップでラベルを使っている場合は、Labeled places.jsonもあるかもしれません。Stopsはこちらも読み込みます。"}, {"@type": "HowToStep", "position": 4, "name": "Stopsで読み込みを開く", "text": "タブバーの右端にある本のボタンからジャーナルを開き、設定の歯車をタップします。読み込む、Google Takeoutの順に選び、Saved Places.jsonを選択します。", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "場所を確認して読み込む", "text": "Stopsは、保存する前に見つかった場所をすべて表示します。不要なもののチェックを外してください。すでに保存してある場所には保存済みと表示され、除外されます。追加先で新規リストのままにすると専用のリストに入り、自分のリストを選ぶこともできます。最後に読み込むをタップします。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Googleマップの保存済みの場所をStopsに読み込む方法", "description": "Googleマップの保存済みの場所やスターを付けた場所を、iPhoneのStopsに移しましょう。Google Takeoutで書き出し、Saved Places.jsonを数回のタップで読み込むだけ。無料。", "step": [{"@type": "HowToStep", "position": 1, "name": "Google Takeoutで場所を書き出す", "text": "takeout.google.comを開いてログインします。すべて選択解除を選び、マップ（あなたの場所）だけにチェックを入れ、JSON形式のままにします。", "image": "https://edliss.com/stops/images/guides/takeout-select.jpg"}, {"@type": "HowToStep", "position": 2, "name": "エクスポートを作成", "text": "次のステップを選び、1回エクスポートのままエクスポートを作成を選びます。数分以内にGoogleからダウンロードリンクがメールで届きます。", "image": "https://edliss.com/stops/images/guides/takeout-create.jpg"}, {"@type": "HowToStep", "position": 3, "name": "ファイルを展開", "text": "メールのzipを「ファイル」で開きます。Takeout › マップ（あなたの場所）の中にSaved Places.jsonがあります。名前はGoogleの言語設定に従います。", "image": "https://edliss.com/stops/images/guides/takeout-files.jpg"}, {"@type": "HowToStep", "position": 4, "name": "Stopsで読み込みを開く", "text": "ジャーナルを開き、設定の歯車をタップします。読み込む、Google Takeoutの順に選び、ファイルを選択します。", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "場所を確認", "text": "不要なもののチェックを外します。すでにある場所には保存済みと表示され、除外されます。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}, {"@type": "HowToStep", "position": 6, "name": "読み込む", "text": "追加先で新規リストのままにするか自分のリストを選び、読み込むをタップします。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://edliss.com/stops/ja/guides/"}, {"@type": "ListItem", "position": 3, "name": "Googleマップの保存済みの場所", "item": "https://edliss.com/stops/ja/guides/import-google-maps-saved-places/"}]}</script>
   <!-- l10n:alternates -->
   <link rel="alternate" hreflang="en" href="https://edliss.com/stops/guides/import-google-maps-saved-places/">
@@ -61,28 +61,42 @@
     <h2>ステップごとに</h2>
     <ol class="steps">
       <li class="step">
-        <!-- Screenshot wanted: images/guides/takeout-select.jpg: Google Takeout with only Maps (your places) ticked -->
         <div class="step-copy">
           <h3>Google Takeoutで場所を書き出す</h3>
-          <p><a href="https://takeout.google.com">takeout.google.com</a>にアクセスしてサインインします。<strong>選択をすべて解除</strong>を選び、<strong>マップ（マイプレイス）</strong>だけにチェックを入れます。形式はJSONのままにします。</p><p>別項目の<strong>マップ</strong>や<strong>保存済み</strong>は選ばないでください。ほかのデータが含まれていて、保存済みのリストには位置情報が含まれません。</p>
+          <p><a href="https://takeout.google.com">takeout.google.com</a>を開いてログインします。<strong>すべて選択解除</strong>を選び、<strong>マップ（あなたの場所）</strong>だけにチェックを入れ、JSON形式のままにします。</p>
         </div>
+          <div class="phone" role="img" aria-label="SafariのGoogle Takeout。「マップ（あなたの場所）」だけにチェック">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-select.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>エクスポートを作成</h3>
-          <p><strong>次のステップ</strong>を選び、<strong>1回エクスポート</strong>のままにして、<strong>エクスポートを作成</strong>を選びます。通常は数分以内に、Googleからダウンロードリンクがメールで届きます。</p>
+          <p><strong>次のステップ</strong>を選び、<strong>1回エクスポート</strong>のまま<strong>エクスポートを作成</strong>を選びます。数分以内にGoogleからダウンロードリンクがメールで届きます。</p>
         </div>
+          <div class="phone" role="img" aria-label="SafariのGoogle Takeout。「1回エクスポート」と「エクスポートを作成」ボタン">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-create.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>iPhoneにファイルを保存</h3>
-          <p>Googleからのメールでzipをダウンロードし、ファイルAppで開いて展開します。<strong>Takeout › マップ（マイプレイス）</strong>の中に<strong>Saved Places.json</strong>があります。ファイル名はGoogleの言語設定によって変わるため、Gespeicherte Orte.jsonのように別の名前になっていることもあります。</p><p>Googleマップでラベルを使っている場合は、<strong>Labeled places.json</strong>もあるかもしれません。Stopsはこちらも読み込みます。</p>
+          <h3>ファイルを展開</h3>
+          <p>メールのzipを「ファイル」で開きます。<strong>Takeout › マップ（あなたの場所）</strong>の中に<strong>Saved Places.json</strong>があります。名前はGoogleの言語設定に従います。</p>
         </div>
+          <div class="phone" role="img" aria-label="「ファイル」アプリで展開したTakeoutのダウンロード。Saved Places.jsonを表示">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-files.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>Stopsで読み込みを開く</h3>
-          <p>タブバーの右端にある本のボタンから<strong>ジャーナル</strong>を開き、<strong>設定</strong>の歯車をタップします。<strong>読み込む</strong>、<strong>Google Takeout</strong>の順に選び、Saved Places.jsonを選択します。</p>
+          <p><strong>ジャーナル</strong>を開き、<strong>設定</strong>の歯車をタップします。<strong>読み込む</strong>、<strong>Google Takeout</strong>の順に選び、ファイルを選択します。</p>
         </div>
           <div class="phone" role="img" aria-label="Stopsの読み込み画面。GPXファイル、Google Takeout、Appleマップのガイド、“写真”とGoogle Timelineからの訪問が並んでいる">
             <div class="screen">
@@ -92,8 +106,8 @@
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>場所を確認して読み込む</h3>
-          <p>Stopsは、保存する前に見つかった場所をすべて表示します。不要なもののチェックを外してください。すでに保存してある場所には<strong>保存済み</strong>と表示され、除外されます。</p><p><strong>追加先</strong>で<strong>新規リスト</strong>のままにすると専用のリストに入り、自分のリストを選ぶこともできます。最後に<strong>読み込む</strong>をタップします。</p>
+          <h3>場所を確認</h3>
+          <p>不要なもののチェックを外します。すでにある場所には<strong>保存済み</strong>と表示され、除外されます。</p>
         </div>
           <div class="phone" role="img" aria-label="Stopsの読み込み確認画面。Saved Places.jsonからのリスボンの場所10か所のうち、2か所は保存済み">
             <div class="screen">
@@ -101,10 +115,16 @@
             </div>
           </div>
       </li>
+      <li class="step">
+        <div class="step-copy">
+          <h3>読み込む</h3>
+          <p><strong>追加先</strong>で<strong>新規リスト</strong>のままにするか自分のリストを選び、<strong>読み込む</strong>をタップします。</p>
+        </div>
+      </li>
     </ol>
 
     <h2>知っておきたいこと</h2>
-    <ul><li>最近のTakeoutファイルには、場所の位置が含まれていないことがよくあります。その場合、Stopsは名前と住所からAppleマップで場所を探すため、長いファイルでは少し時間がかかります。</li><li>Stopsは判別できる場所にはカテゴリを付けるので、ベーカリーは「飲食」、ビーチは「ビーチ」として取り込まれます。</li><li>読み込みは無料です。Appleマップでの検索を除き、デバイスから外に出るものは何もありません。</li></ul>
+    <ul><li>Google マップでラベルを使っていると、Takeoutに<strong>Labeled places.json</strong>も含まれることがあります。Stopsはこのファイルも読み込みます。</li><li>最近のTakeoutファイルには、場所の位置が含まれていないことがよくあります。その場合、Stopsは名前と住所からAppleマップで場所を探すため、長いファイルでは少し時間がかかります。</li><li>Stopsは判別できる場所にはカテゴリを付けるので、ベーカリーは「飲食」、ビーチは「ビーチ」として取り込まれます。</li><li>読み込みは無料です。Appleマップでの検索を除き、デバイスから外に出るものは何もありません。</li></ul>
 
     <h2>ほかのガイド</h2>
     <div class="guide-list"><a href="../import-apple-maps-guide/"><strong>Appleマップのガイド</strong><span>Appleマップで作ったガイドを、スポットのリストにしましょう。</span></a><a href="../import-gpx-file/"><strong>GPXファイル</strong><span>ハイキング、サイクリング、GPSのAppのウェイポイントをスポットとして取り込みましょう。</span></a><a href="../import-google-timeline/"><strong>Googleマップのタイムライン</strong><span>Googleマップのタイムラインの書き出しファイルから、何年分もの過去の訪問を埋めましょう。</span></a></div>

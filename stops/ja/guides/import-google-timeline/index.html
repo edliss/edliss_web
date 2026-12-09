@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../../images/app-icon.png">
   <link rel="stylesheet" href="../../../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "GoogleマップのタイムラインをStopsに取り込む方法", "description": "AndroidやiPhoneからGoogleマップのタイムラインを書き出してStopsに読み込めば、過去の旅行、町、国が自動で埋まります。読み取りはデバイス上で行われます。", "step": [{"@type": "HowToStep", "position": 1, "name": "Googleからタイムラインを書き出す", "text": "Androidの場合、スマートフォンの設定アプリを開き、位置情報 › 位置情報サービス › タイムラインに進んで、タイムライン データをエクスポートを選びます。機種によっては、タイムラインが位置情報のすぐ下にあります。iPhoneの場合、Googleマップを開き、プロフィール写真をタップして設定を開きます。タイムラインと位置情報の設定の中にあるタイムライン データをエクスポートを選び、ファイルを「ファイル」に保存します。ファイル名は通常Timeline.jsonまたはlocation-history.jsonです。iCloud DriveやAirDropなどでiPhoneに転送してください。"}, {"@type": "HowToStep", "position": 2, "name": "Stopsで読み込みを開く", "text": "タブバーの右端にある本のボタンからジャーナルを開き、設定の歯車をタップします。読み込む、Google Timelineからの訪問の順に選びます。何かを読み取る前に、読み込みによって何が変わるかが画面に表示されます。", "image": "https://edliss.com/stops/images/guides/google-timeline-intro.jpg"}, {"@type": "HowToStep", "position": 3, "name": "ファイルを選ぶ", "text": "ファイルを選択 をタップし、書き出したファイルを選びます。以前のTakeoutのダウンロードは月ごとに1ファイルに分かれているので、まとめてすべて選択してください。"}, {"@type": "HowToStep", "position": 4, "name": "見つかった内容を確認して追加", "text": "Stopsは、見つかった訪問の件数、日数、どの年にわたるかを表示します。すでにタイムラインにある日はそのまま残ります。追加をタップします。", "image": "https://edliss.com/stops/images/guides/google-timeline-found.jpg"}, {"@type": "HowToStep", "position": 5, "name": "ジャーナルの作成を待つ", "text": "StopsはAppleマップで各場所の名前を調べながら、旅行と国を割り出していきます。進み具合は ジャーナルを作成中 のカードに表示されます。履歴が長いと時間がかかりますが、次にStopsを開いたときに続きから再開します。"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "GoogleマップのタイムラインをStopsに取り込む方法", "description": "AndroidやiPhoneからGoogleマップのタイムラインを書き出してStopsに読み込めば、過去の旅行、町、国が自動で埋まります。読み取りはデバイス上で行われます。", "step": [{"@type": "HowToStep", "position": 1, "name": "GoogleからTimelineを書き出す", "text": "Google マップでプロフィール写真をタップして設定を開き、タイムライン データをエクスポートを選びます。Androidでは設定 › 位置情報 › タイムラインにあります。"}, {"@type": "HowToStep", "position": 2, "name": "ファイルをiPhoneに送る", "text": "iCloud DriveやAirDropなどを使います。ファイル名はたいていTimeline.jsonまたはlocation-history.jsonです。"}, {"@type": "HowToStep", "position": 3, "name": "Stopsで読み込みを開く", "text": "ジャーナルを開き、設定の歯車をタップします。読み込む、Google Timelineからの訪問の順に選びます。", "image": "https://edliss.com/stops/images/guides/google-timeline-intro.jpg"}, {"@type": "HowToStep", "position": 4, "name": "ファイルを選ぶ", "text": "ファイルを選択 をタップし、書き出したファイルを選びます。以前のTakeoutのダウンロードは月ごとに1ファイルに分かれているので、まとめてすべて選択してください。", "image": "https://edliss.com/stops/images/guides/google-timeline-intro.jpg"}, {"@type": "HowToStep", "position": 5, "name": "確認して追加", "text": "Stopsは、見つかった訪問の件数と、どの年にわたるかを表示します。すでにタイムラインにある日はそのまま残ります。追加をタップします。", "image": "https://edliss.com/stops/images/guides/google-timeline-found.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://edliss.com/stops/ja/guides/"}, {"@type": "ListItem", "position": 3, "name": "Googleマップのタイムライン", "item": "https://edliss.com/stops/ja/guides/import-google-timeline/"}]}</script>
   <!-- l10n:alternates -->
   <link rel="alternate" hreflang="en" href="https://edliss.com/stops/guides/import-google-timeline/">
@@ -61,16 +61,21 @@
     <h2>ステップごとに</h2>
     <ol class="steps">
       <li class="step">
-        <!-- Screenshot wanted: images/guides/google-timeline-export.jpg: Export Timeline data in Google Maps or Android settings -->
         <div class="step-copy">
-          <h3>Googleからタイムラインを書き出す</h3>
-          <p><strong>Androidの場合</strong>、スマートフォンの設定アプリを開き、<strong>位置情報 › 位置情報サービス › タイムライン</strong>に進んで、<strong>タイムライン データをエクスポート</strong>を選びます。機種によっては、タイムラインが位置情報のすぐ下にあります。</p><p><strong>iPhoneの場合</strong>、Googleマップを開き、プロフィール写真をタップして設定を開きます。タイムラインと位置情報の設定の中にある<strong>タイムライン データをエクスポート</strong>を選び、ファイルを「ファイル」に保存します。</p><p>ファイル名は通常<strong>Timeline.json</strong>または<strong>location-history.json</strong>です。iCloud DriveやAirDropなどでiPhoneに転送してください。</p>
+          <h3>GoogleからTimelineを書き出す</h3>
+          <p>Google マップでプロフィール写真をタップして設定を開き、<strong>タイムライン データをエクスポート</strong>を選びます。Androidでは<strong>設定 › 位置情報 › タイムライン</strong>にあります。</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-copy">
+          <h3>ファイルをiPhoneに送る</h3>
+          <p>iCloud DriveやAirDropなどを使います。ファイル名はたいてい<strong>Timeline.json</strong>または<strong>location-history.json</strong>です。</p>
         </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>Stopsで読み込みを開く</h3>
-          <p>タブバーの右端にある本のボタンから<strong>ジャーナル</strong>を開き、<strong>設定</strong>の歯車をタップします。<strong>読み込む</strong>、<strong>Google Timelineからの訪問</strong>の順に選びます。何かを読み取る前に、読み込みによって何が変わるかが画面に表示されます。</p>
+          <p><strong>ジャーナル</strong>を開き、<strong>設定</strong>の歯車をタップします。<strong>読み込む</strong>、<strong>Google Timelineからの訪問</strong>の順に選びます。</p>
         </div>
           <div class="phone" role="img" aria-label="StopsのGoogle Timeline読み込み画面。読み込みで何が変わるかの説明と「ファイルを選択」ボタン">
             <div class="screen">
@@ -86,8 +91,8 @@
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>見つかった内容を確認して追加</h3>
-          <p>Stopsは、見つかった訪問の件数、日数、どの年にわたるかを表示します。すでにタイムラインにある日はそのまま残ります。<strong>追加</strong>をタップします。</p>
+          <h3>確認して追加</h3>
+          <p>Stopsは、見つかった訪問の件数と、どの年にわたるかを表示します。すでにタイムラインにある日はそのまま残ります。<strong>追加</strong>をタップします。</p>
         </div>
           <div class="phone" role="img" aria-label="書き出しファイルを読み取った後のStopsのGoogle Timeline読み込み画面：2013年から2024年までの708日間で964件の訪問">
             <div class="screen">
@@ -95,16 +100,10 @@
             </div>
           </div>
       </li>
-      <li class="step">
-        <div class="step-copy">
-          <h3>ジャーナルの作成を待つ</h3>
-          <p>StopsはAppleマップで各場所の名前を調べながら、旅行と国を割り出していきます。進み具合は<strong>ジャーナルを作成中</strong>のカードに表示されます。履歴が長いと時間がかかりますが、次にStopsを開いたときに続きから再開します。</p>
-        </div>
-      </li>
     </ol>
 
     <h2>知っておきたいこと</h2>
-    <ul><li>ファイルはデバイス上で読み取られます。各場所とその時刻だけが、あなた自身のiCloudに保持されます。</li><li>気が変わったら、同じ画面の<strong>読み込んだ訪問を削除</strong>で、すべてのデバイスから削除できます。</li><li>一部の地域ではGoogleからCSV形式で書き出されますが、Stopsはまだ読み込めません。</li></ul>
+    <ul><li>その後、StopsはAppleのマップで各地点に名前を付け、旅行と国を割り出します。<strong>ジャーナルを作成中</strong>のカードに進み具合が表示されます。長い履歴には時間がかかりますが、次にStopsを開いたときに続きから進みます。</li><li>ファイルはデバイス上で読み取られます。各場所とその時刻だけが、あなた自身のiCloudに保持されます。</li><li>気が変わったら、同じ画面の<strong>読み込んだ訪問を削除</strong>で、すべてのデバイスから削除できます。</li><li>一部の地域ではGoogleからCSV形式で書き出されますが、Stopsはまだ読み込めません。</li></ul>
 
     <h2>ほかのガイド</h2>
     <div class="guide-list"><a href="../import-visits-from-photos/"><strong>“写真”からの訪問</strong><span>写真を撮った場所と時刻を、何年分もの過去の訪問に。</span></a><a href="../import-google-maps-saved-places/"><strong>Googleマップの保存済みの場所</strong><span>スターを付けた場所や保存した場所を、Google TakeoutでGoogleマップから移しましょう。</span></a><a href="../export-your-places/"><strong>場所を書き出す</strong><span>スポット、リスト、タイムラインを、GPX、KML、CSVでどこへでも。</span></a></div>

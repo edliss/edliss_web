@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" href="../../../images/app-icon.png">
   <link rel="stylesheet" href="../../../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "如何將你的 Google Maps 已儲存地點輸入 Stops", "description": "在 iPhone 上將 Google Maps 中已儲存和加星號的地點移到 Stops：先用 Google Takeout 輸出，再點幾下輸入 Saved Places.json。免費。", "step": [{"@type": "HowToStep", "position": 1, "name": "向 Google Takeout 索取你的地點", "text": "前往 takeout.google.com 並登入。選擇取消全選，然後只勾選地圖 (你的地點)。格式保留為 JSON。不要選擇另外的地圖或已儲存項目：它們包含其他內容，而且「已儲存」列表不含位置資訊。"}, {"@type": "HowToStep", "position": 2, "name": "建立匯出檔案", "text": "選擇下一步，保留匯出一次，然後選擇建立匯出作業。Google 會以電子郵件寄給你下載連結，通常在幾分鐘內。"}, {"@type": "HowToStep", "position": 3, "name": "將檔案儲存到 iPhone", "text": "從 Google 的電子郵件下載 zip 檔，並在「檔案」App 中打開以解壓縮。在 Takeout › Maps (your places) 中，你會找到 Saved Places.json。檔名會依你的 Google 語言而定，因此可能是其他名稱，例如 Gespeicherte Orte.json。如果你在 Google Maps 中使用標籤，可能還會有 Labeled places.json。Stops 也會讀取這個檔案。"}, {"@type": "HowToStep", "position": 4, "name": "在 Stops 中打開「輸入」", "text": "從標籤列末端的書本按鈕打開手記，然後點一下設定齒輪。選擇輸入，再選擇 Google Takeout，然後選取 Saved Places.json。", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "檢查地點並輸入", "text": "Stops 會在儲存任何內容之前，顯示它找到的每個地點。取消勾選你不要的地點。你已經有的地點會標示為已儲存，並且不會列入。在新增至下方，保留新列表即可將它們放進專屬列表，或選擇你的其中一個列表。然後點一下輸入。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "如何將你的 Google Maps 已儲存地點輸入 Stops", "description": "在 iPhone 上將 Google Maps 中已儲存和加星號的地點移到 Stops：先用 Google Takeout 輸出，再點幾下輸入 Saved Places.json。免費。", "step": [{"@type": "HowToStep", "position": 1, "name": "向 Google Takeout 索取你的地點", "text": "前往 takeout.google.com 並登入。選擇取消全選，然後只勾選地圖（你的地點），格式保留 JSON。", "image": "https://edliss.com/stops/images/guides/takeout-select.jpg"}, {"@type": "HowToStep", "position": 2, "name": "建立匯出檔案", "text": "選擇下一步，保留匯出一次，然後選擇建立匯出。幾分鐘內 Google 會透過電子郵件寄送下載連結。", "image": "https://edliss.com/stops/images/guides/takeout-create.jpg"}, {"@type": "HowToStep", "position": 3, "name": "解壓縮檔案", "text": "在「檔案」中打開郵件裡的 zip。Takeout › 地圖（你的地點）中有 Saved Places.json，檔名跟隨你的 Google 語言。", "image": "https://edliss.com/stops/images/guides/takeout-files.jpg"}, {"@type": "HowToStep", "position": 4, "name": "在 Stops 中打開「輸入」", "text": "打開手記，然後點一下設定齒輪。選擇輸入，再選擇 Google Takeout，然後選取檔案。", "image": "https://edliss.com/stops/images/guides/import-menu.jpg"}, {"@type": "HowToStep", "position": 5, "name": "檢查地點", "text": "取消勾選你不要的地點。你已經有的地點會標示為已儲存，並且不會列入。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}, {"@type": "HowToStep", "position": 6, "name": "輸入", "text": "在新增至下方，保留新列表或選擇你的其中一個列表，然後點一下輸入。", "image": "https://edliss.com/stops/images/guides/import-takeout.jpg"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stops", "item": "https://edliss.com/stops/zh-hant/"}, {"@type": "ListItem", "position": 2, "name": "指南", "item": "https://edliss.com/stops/zh-hant/guides/"}, {"@type": "ListItem", "position": 3, "name": "Google Maps 已儲存地點", "item": "https://edliss.com/stops/zh-hant/guides/import-google-maps-saved-places/"}]}</script>
   <!-- l10n:alternates -->
   <link rel="alternate" hreflang="en" href="https://edliss.com/stops/guides/import-google-maps-saved-places/">
@@ -61,28 +61,42 @@
     <h2>逐步說明</h2>
     <ol class="steps">
       <li class="step">
-        <!-- Screenshot wanted: images/guides/takeout-select.jpg: Google Takeout with only Maps (your places) ticked -->
         <div class="step-copy">
           <h3>向 Google Takeout 索取你的地點</h3>
-          <p>前往 <a href="https://takeout.google.com">takeout.google.com</a> 並登入。選擇<strong>取消全選</strong>，然後只勾選<strong>地圖 (你的地點)</strong>。格式保留為 JSON。</p><p>不要選擇另外的<strong>地圖</strong>或<strong>已儲存</strong>項目：它們包含其他內容，而且「已儲存」列表不含位置資訊。</p>
+          <p>前往 <a href="https://takeout.google.com">takeout.google.com</a> 並登入。選擇<strong>取消全選</strong>，然後只勾選<strong>地圖（你的地點）</strong>，格式保留 JSON。</p>
         </div>
+          <div class="phone" role="img" aria-label="Safari 中的 Google Takeout，只勾選了「地圖（你的地點）」">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-select.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>建立匯出檔案</h3>
-          <p>選擇<strong>下一步</strong>，保留<strong>匯出一次</strong>，然後選擇<strong>建立匯出作業</strong>。Google 會以電子郵件寄給你下載連結，通常在幾分鐘內。</p>
+          <p>選擇<strong>下一步</strong>，保留<strong>匯出一次</strong>，然後選擇<strong>建立匯出</strong>。幾分鐘內 Google 會透過電子郵件寄送下載連結。</p>
         </div>
+          <div class="phone" role="img" aria-label="Safari 中的 Google Takeout，設為「匯出一次」，帶有「建立匯出」按鈕">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-create.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>將檔案儲存到 iPhone</h3>
-          <p>從 Google 的電子郵件下載 zip 檔，並在「檔案」App 中打開以解壓縮。在 <strong>Takeout › Maps (your places)</strong> 中，你會找到 <strong>Saved Places.json</strong>。檔名會依你的 Google 語言而定，因此可能是其他名稱，例如 Gespeicherte Orte.json。</p><p>如果你在 Google Maps 中使用標籤，可能還會有 <strong>Labeled places.json</strong>。Stops 也會讀取這個檔案。</p>
+          <h3>解壓縮檔案</h3>
+          <p>在「檔案」中打開郵件裡的 zip。<strong>Takeout › 地圖（你的地點）</strong>中有 <strong>Saved Places.json</strong>，檔名跟隨你的 Google 語言。</p>
         </div>
+          <div class="phone" role="img" aria-label="「檔案」App 中已解壓縮的 Takeout 下載內容，顯示 Saved Places.json">
+            <div class="screen">
+              <img class="shot" src="../../../images/guides/takeout-files.webp" alt="" width="640" height="1391" loading="lazy">
+            </div>
+          </div>
       </li>
       <li class="step">
         <div class="step-copy">
           <h3>在 Stops 中打開「輸入」</h3>
-          <p>從標籤列末端的書本按鈕打開<strong>手記</strong>，然後點一下<strong>設定</strong>齒輪。選擇<strong>輸入</strong>，再選擇 <strong>Google Takeout</strong>，然後選取 Saved Places.json。</p>
+          <p>打開<strong>手記</strong>，然後點一下<strong>設定</strong>齒輪。選擇<strong>輸入</strong>，再選擇 <strong>Google Takeout</strong>，然後選取檔案。</p>
         </div>
           <div class="phone" role="img" aria-label="Stops 的輸入畫面，列出 GPX 檔案、Google Takeout、Apple 地圖指南，以及來自「照片」和 Google Timeline 的造訪紀錄">
             <div class="screen">
@@ -92,8 +106,8 @@
       </li>
       <li class="step">
         <div class="step-copy">
-          <h3>檢查地點並輸入</h3>
-          <p>Stops 會在儲存任何內容之前，顯示它找到的每個地點。取消勾選你不要的地點。你已經有的地點會標示為<strong>已儲存</strong>，並且不會列入。</p><p>在<strong>新增至</strong>下方，保留<strong>新列表</strong>即可將它們放進專屬列表，或選擇你的其中一個列表。然後點一下<strong>輸入</strong>。</p>
+          <h3>檢查地點</h3>
+          <p>取消勾選你不要的地點。你已經有的地點會標示為<strong>已儲存</strong>，並且不會列入。</p>
         </div>
           <div class="phone" role="img" aria-label="Stops 的輸入檢查畫面，顯示來自 Saved Places.json 的十個里斯本地點，其中兩個已儲存">
             <div class="screen">
@@ -101,10 +115,16 @@
             </div>
           </div>
       </li>
+      <li class="step">
+        <div class="step-copy">
+          <h3>輸入</h3>
+          <p>在<strong>新增至</strong>下方，保留<strong>新列表</strong>或選擇你的其中一個列表，然後點一下<strong>輸入</strong>。</p>
+        </div>
+      </li>
     </ol>
 
     <h2>須知</h2>
-    <ul><li>近期的 Takeout 檔案常常缺少地點的位置。這時 Stops 會依名稱和地址在 Apple 地圖中尋找，檔案很長時需要一點時間。</li><li>Stops 會在能判斷時為每個地點指定類別，因此麵包店會歸為「餐飲」，海灘會歸為「海灘」。</li><li>輸入是免費的，除了在 Apple 地圖中查詢之外，沒有任何資料會離開你的裝置。</li></ul>
+    <ul><li>如果你在 Google 地圖中使用標籤，Takeout 可能也會提供 <strong>Labeled places.json</strong>。Stops 也會讀取這個檔案。</li><li>近期的 Takeout 檔案常常缺少地點的位置。這時 Stops 會依名稱和地址在 Apple 地圖中尋找，檔案很長時需要一點時間。</li><li>Stops 會在能判斷時為每個地點指定類別，因此麵包店會歸為「餐飲」，海灘會歸為「海灘」。</li><li>輸入是免費的，除了在 Apple 地圖中查詢之外，沒有任何資料會離開你的裝置。</li></ul>
 
     <h2>更多指南</h2>
     <div class="guide-list"><a href="../import-apple-maps-guide/"><strong>Apple 地圖指南</strong><span>把你在 Apple 地圖中建立的指南變成停靠點列表。</span></a><a href="../import-gpx-file/"><strong>GPX 檔案</strong><span>把健行、單車和 GPS App 中的航點帶進來，成為停靠點。</span></a><a href="../import-google-timeline/"><strong>Google Maps Timeline</strong><span>從 Google Maps Timeline 輸出檔填入多年來的過往造訪紀錄。</span></a></div>
