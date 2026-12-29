@@ -641,19 +641,21 @@ section {
 
 .patch-cloud img {
   position: absolute;
-  width: 34%;
+  width: 38%;
   filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.25));
   animation: float 7s ease-in-out infinite;
 }
 
-.patch-cloud img:nth-child(1) { left: 4%; top: 6%; transform: rotate(-9deg); }
-.patch-cloud img:nth-child(2) { left: 36%; top: 0; animation-delay: -1s; }
-.patch-cloud img:nth-child(3) { left: 66%; top: 10%; transform: rotate(8deg); animation-delay: -2s; }
-.patch-cloud img:nth-child(4) { left: 0; top: 40%; transform: rotate(5deg); animation-delay: -3s; }
-.patch-cloud img:nth-child(5) { left: 33%; top: 34%; width: 38%; animation-delay: -4s; z-index: 2; }
-.patch-cloud img:nth-child(6) { left: 68%; top: 44%; transform: rotate(-6deg); animation-delay: -5s; }
-.patch-cloud img:nth-child(7) { left: 14%; top: 70%; transform: rotate(-4deg); animation-delay: -2.5s; }
-.patch-cloud img:nth-child(8) { left: 52%; top: 72%; transform: rotate(7deg); animation-delay: -1.5s; }
+/* Coins piled loosely: uneven sizes, tilts and gaps, each overlapping a neighbour. Lower
+   coins lie on top, so an overlap hides a year rather than a name. */
+.patch-cloud img:nth-child(1) { left: 2%; top: 9%; width: 36%; transform: rotate(-14deg); z-index: 1; }
+.patch-cloud img:nth-child(2) { left: 29%; top: -2%; width: 41%; transform: rotate(6deg); animation-delay: -1s; z-index: 1; }
+.patch-cloud img:nth-child(3) { left: 63%; top: 14%; width: 35%; transform: rotate(17deg); animation-delay: -2s; z-index: 1; }
+.patch-cloud img:nth-child(4) { left: -3%; top: 41%; width: 39%; transform: rotate(9deg); animation-delay: -3s; z-index: 3; }
+.patch-cloud img:nth-child(5) { left: 30%; top: 30%; width: 44%; transform: rotate(-5deg); animation-delay: -4s; z-index: 2; }
+.patch-cloud img:nth-child(6) { left: 64%; top: 44%; width: 37%; transform: rotate(-19deg); animation-delay: -5s; z-index: 3; }
+.patch-cloud img:nth-child(7) { left: 9%; top: 68%; width: 34%; transform: rotate(-8deg); animation-delay: -2.5s; z-index: 4; }
+.patch-cloud img:nth-child(8) { left: 43%; top: 63%; width: 40%; transform: rotate(12deg); animation-delay: -1.5s; z-index: 4; }
 
 @keyframes float {
   50% {
@@ -1005,13 +1007,13 @@ section {
 }
 
 .device.duo-closed .screen {
-  left: 5.59%;
-  top: 3.69%;
-  width: 88.82%;
-  height: 92.62%;
+  left: 5.5%;
+  top: 3.59%;
+  width: 88.88%;
+  height: 92.74%;
   /* Tight corners on the hinge side, round ones on the free edge, as the
-     opening is cut. */
-  border-radius: 3% 12% 12% 3% / 2% 8% 8% 2%;
+     opening is cut: about 12 and 90 px radii on the 800 px bezel. */
+  border-radius: 1.6% 12.5% 12.5% 1.6% / 1.1% 8.6% 8.6% 1.1%;
 }
 
 /* iPhone Duo, open, in landscape: the inner display. Bezel 3093 x 2247 (the
@@ -1033,15 +1035,40 @@ section {
   border-radius: 6.5% / 9%;
 }
 
-/* The Duo section: the open phone alone, since the Everywhere scroller
-   already shows it closed. */
-.duo-pair {
+/* The Duo section: the open phone in front with the passport spread across
+   it, and the phone folded on either side, a little smaller and tucked
+   behind it, as the hero's phones are: the passport shut on one, the map on
+   the other. */
+.duo-trio {
   display: flex;
   justify-content: center;
+  align-items: flex-end;
 }
 
-@media (max-width: 760px) {
-  .duo-pair .device.duo-open {
+.duo-trio .device.duo-open {
+  z-index: 1;
+  width: 600px;
+}
+
+.duo-trio .device.duo-closed.side {
+  width: 230px;
+  margin-bottom: 24px;
+}
+
+.duo-trio .side.left {
+  margin-right: -60px;
+}
+
+.duo-trio .side.right {
+  margin-left: -60px;
+}
+
+@media (max-width: 900px) {
+  .duo-trio .device.duo-closed.side {
+    display: none;
+  }
+
+  .duo-trio .device.duo-open {
     width: 88vw;
   }
 }
